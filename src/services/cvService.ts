@@ -1,10 +1,7 @@
-import type { Cv } from '../types';
-import { cvFixture } from '../data/cv';
+import { CV } from '@/types';
+import { cvData } from '@/data/cv';
 
-const SIMULATED_LATENCY_MS = 250;
-
-export async function getCv(): Promise<Cv> {
-  return new Promise((resolve) => {
-    setTimeout(() => resolve(cvFixture), SIMULATED_LATENCY_MS);
-  });
+export async function getCv(): Promise<CV> {
+  await new Promise((resolve) => setTimeout(resolve, 600));
+  return cvData;
 }

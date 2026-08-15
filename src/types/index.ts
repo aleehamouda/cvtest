@@ -1,20 +1,10 @@
-export interface SocialLink {
-  platform: string;
-  url: string;
-}
-
-export interface Skill {
+export interface Project {
+  slug: string;
   name: string;
-  category: string;
-  proficiency: number;
-}
-
-export interface CV {
-  name: string;
-  title: string;
-  location: string;
-  avatar: string;
-  bio: string;
-  socials: SocialLink[];
-  skills: Skill[];
+  summary: string;
+  description: string;
+  techStack: string[];
+  repoUrl?: string;
+  demoUrl?: string;
+  featured: boolean;
 }
